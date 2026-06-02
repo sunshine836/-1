@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全球旅游攻略 - Travel Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🌍 旅游攻略</div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#destinations">目的地</a></li>
+                <li><a href="#guides">攻略</a></li>
+                <li><a href="#tips">旅游贴士</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 顶部横幅 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>探索世界的美妙旅程</h1>
+            <p>发现隐藏的宝藏，体验文化多样性</p>
+            <button class="cta-button">开始探索</button>
+        </div>
+    </section>
+
+    <!-- 搜索区域 -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="搜索目的地..." class="search-input">
+                <button class="search-btn">🔍 搜索</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 目的地区域 -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2>热门目的地</h2>
+            <div class="destination-grid" id="destinationGrid">
+                <!-- 动态生成的目的地卡片 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 旅游攻略区域 -->
+    <section id="guides" class="guides">
+        <div class="container">
+            <h2>旅游攻略</h2>
+            <div class="guides-grid" id="guidesGrid">
+                <!-- 动态生成的攻略卡片 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 旅游贴士区域 -->
+    <section id="tips" class="tips">
+        <div class="container">
+            <h2>实用旅游贴士</h2>
+            <div class="tips-list">
+                <div class="tip-card">
+                    <span class="tip-icon">🎒</span>
+                    <h3>打包建议</h3>
+                    <p>根据目的地气候准备衣物，不要过度打包。携带必需的文件和药物。</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">💰</span>
+                    <h3>预算规划</h3>
+                    <p>提前制定预算，包括住宿、食物、交通和活动。留出10-15%的突发费用。</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">🗺️</span>
+                    <h3>路线规划</h3>
+                    <p>提前计划行程，预订热门景点门票。使用地图应用规划交通路线。</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">🏥</span>
+                    <h3>健康安全</h3>
+                    <p>购买旅游保险，了解目的地的医疗设施。携带常用药物和急救包。</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">📸</span>
+                    <h3>摄影技巧</h3>
+                    <p>利用黄金时段拍摄，尊重当地文化和隐私。备好电池和存储卡。</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">🤝</span>
+                    <h3>文化尊重</h3>
+                    <p>学习基本的当地语言问候，尊重当地风俗和习惯。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们区域 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>联系我们</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="您的名字" required>
+                <input type="email" placeholder="您的邮箱" required>
+                <textarea placeholder="您的留言" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">发送留言</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 全球旅游攻略网站。保留所有权利。</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
